@@ -1,3 +1,3 @@
 # For users
 
-# For Developers
+# For developers
