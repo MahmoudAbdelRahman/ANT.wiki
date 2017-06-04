@@ -5,4 +5,6 @@ To install scikit-learn on your machine, you can follow instructions on this lin
 #### It is highly recommended to install scikit-learn via a python bundle, these come with all required libraries, such as: [Python(x,y)](http://python-xy.github.io/), [Anaconda](https://www.continuum.io/downloads) and [Canopy](https://www.enthought.com/products/canopy/)
 On the other hand, this plugin (in the present time) has been tested in Windows environment with python 2.7. If you are using earlier of latter versions, we highly recommend that you kindly submit any bug appears. 
 
+![plugnplay](https://cloud.githubusercontent.com/assets/6969514/26765670/03332d34-4981-11e7-9778-d209cf9b3bcd.jpg)
+
 # For developers
